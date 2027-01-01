@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ويسو — البرامج والألعاب</title>
+<meta name="description" content="كل برامج وألعاب ويسو في مكان واحد: أسهم، ويسو ستور، نداء الفلاح، ويسو ديك، ويسو لايف ستوديو. تحميل مباشر، بالنسخة والحجم وأقل أندرويد.">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="ويسو — البرامج والألعاب">
+<meta property="og:description" content="كل برامج وألعاب ويسو في مكان واحد، بتحميل مباشر.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/weso-mark.png">
+<link rel="apple-touch-icon" href="assets/weso-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">روح للمحتوى</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="ويسو — البرامج والألعاب">
+      <img src="assets/weso-mark.png" alt="" width="36" height="36" class="brand__mark">
+      <span class="brand__text">
+        <strong>ويسو</strong>
+        <small>البرامج والألعاب</small>
+      </span>
+    </a>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="غيّر الوضع" aria-pressed="false"></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <h1>ويسو — البرامج والألعاب</h1>
+    <p class="hero__sub">كل اللي عملناه، في مكان واحد. اللي جاهز تحمّله على طول، واللي لسه شغّالين عليه مكتوب.</p>
+    <ul class="hero__stats" id="stats" aria-live="polite"></ul>
+  </section>
+
+  <section class="controls wrap" aria-label="بحث وفلتر">
+    <div class="search">
+      <span class="search__icon" aria-hidden="true"></span>
+      <input id="q" type="search" placeholder="دوّر على برنامج أو لعبة…" autocomplete="off" aria-label="بحث">
+    </div>
+    <div class="filters">
+      <div class="chips" id="chips" role="tablist" aria-label="التصنيفات"></div>
+      <label class="sort">
+        <span>ترتيب</span>
+        <select id="sort" aria-label="ترتيب النتائج">
+          <option value="new">الأحدث</option>
+          <option value="old">الأقدم</option>
+          <option value="name">الاسم</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section class="wrap section" id="availableSection">
+    <h2 class="section__title">متاح للتحميل</h2>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty__title">مفيش حاجة بالاسم ده</p>
+      <p class="empty__sub">جرّب كلمة تانية أو اختار تصنيف مختلف.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="soonSection">
+    <h2 class="section__title">قريب <span class="section__hint">— لسه شغّالين عليها</span></h2>
+    <div class="soon" id="soon"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>ويسو — بنعمل برامج وألعاب، وبنطوّرها واحدة واحدة.</p>
+    <p class="footer__links">
+      <a href="https://weso.live">weso.live</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://salat.weso.live">salat.weso.live</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/wesamtechno/weso-apk">GitHub</a>
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
