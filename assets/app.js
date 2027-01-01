@@ -250,7 +250,7 @@
       stars.appendChild(sb);
     }
     rating.appendChild(stars);
-    rating.appendChild(make("span", "rating__text", "…"));
+    rating.appendChild(make("span", "rating__text", ""));
     card.appendChild(rating);
 
     var actions = make("div", "card__actions");
@@ -334,7 +334,7 @@
     if (mine) paintStars(id, mine);
     return loadStars(id).then(function (res) {
       if (!label) return;
-      if (!res) { label.textContent = "التقييم مش متاح دلوقتي"; return; }
+      if (!res) { var r = card.querySelector(".rating"); if (r) r.hidden = true; return; }
       if (!res.votes) {
         label.textContent = mine ? "قيّمتك: " + mine + " — وانت أول واحد" : "لسه محدش قيّم";
         return;
