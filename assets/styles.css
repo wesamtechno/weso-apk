@@ -510,6 +510,7 @@ html:not([data-theme="dark"]) .iconbtn__moon { opacity: 0; transform: scale(.6);
 .shots {
   min-width: 0;
   display: flex;
+  justify-content: center;
   gap: 8px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -523,6 +524,7 @@ html:not([data-theme="dark"]) .iconbtn__moon { opacity: 0; transform: scale(.6);
   flex: 0 0 auto;
   scroll-snap-align: start;
   width: 118px;
+  aspect-ratio: 9 / 19.5;
   border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -530,7 +532,7 @@ html:not([data-theme="dark"]) .iconbtn__moon { opacity: 0; transform: scale(.6);
 }
 .shot img {
   width: 100%;
-  height: 210px;
+  height: 100%;
   object-fit: cover;
   object-position: top center;
   display: block;

@@ -188,7 +188,6 @@
       var img = document.createElement("img");
       img.src = src;
       img.alt = item.name + " — صورة " + (idx + 1);
-      img.loading = "lazy";
       img.decoding = "async";
       fig.appendChild(img);
       strip.appendChild(fig);
