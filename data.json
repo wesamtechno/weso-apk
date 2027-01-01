@@ -1,10 +1,22 @@
 {
   "updated": "2027-01-01",
   "categories": [
-    { "id": "games", "name": "ألعاب" },
-    { "id": "kids", "name": "تطبيقات أطفال" },
-    { "id": "deen", "name": "ديني" },
-    { "id": "tools", "name": "برامج" }
+    {
+      "id": "games",
+      "name": "ألعاب"
+    },
+    {
+      "id": "kids",
+      "name": "تطبيقات أطفال"
+    },
+    {
+      "id": "deen",
+      "name": "ديني"
+    },
+    {
+      "id": "tools",
+      "name": "برامج"
+    }
   ],
   "items": [
     {
@@ -19,9 +31,15 @@
       "size": "65 كيلو",
       "minAndroid": "أندرويد 5",
       "icon": "assets/icons/arrows.png",
-      "shots": ["assets/shots/arrows-board.png", "assets/shots/arrows-night.png", "assets/shots/arrows-grid.png"],
+      "shots": [
+        "assets/shots/arrows-board.png",
+        "assets/shots/arrows-night.png",
+        "assets/shots/arrows-grid.png"
+      ],
       "download": "download/arrows-1.7.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.thinarrows"
     },
     {
       "id": "weso-zombie",
@@ -31,12 +49,15 @@
       "platform": "أندرويد",
       "description": "لعبة زومبي من برامجنا، النسخة السابعة. بتلعب على موبايلك من غير نت، والملف كله 10 ميجا.",
       "version": "7.0",
-      "updated": "2027-01-01",
+      "updated": "",
       "size": "9.6 ميجا",
       "minAndroid": "أندرويد 6",
       "icon": "assets/icons/weso-zombie.png",
       "download": "download/weso-zombie-7.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "live.weso.zombie",
+      "shots": []
     },
     {
       "id": "sudoku",
@@ -46,12 +67,15 @@
       "platform": "أندرويد",
       "description": "سودوكو بثيمات مصرية قديمة: بردية، حجر رملي، وجرانيت. نهاري وليلي وإعدادات تظبط بيها اللعب.",
       "version": "1.0",
-      "updated": "2027-01-01",
+      "updated": "2026-12-31",
       "size": "426 كيلو",
       "minAndroid": "أندرويد 5",
       "icon": "assets/icons/sudoku.png",
       "download": "download/sudoku.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.sudoku",
+      "shots": []
     },
     {
       "id": "animal-sounds",
@@ -61,12 +85,15 @@
       "platform": "أندرويد",
       "description": "30 حيوان بصور حقيقية وصوت كل واحد مسجّل. الطفل يدوس على الصورة يسمع الصوت ويتعلم الاسم، من غير نت ومن غير إعلانات.",
       "version": "1.0",
-      "updated": "2027-01-01",
+      "updated": "2026-12-31",
       "size": "793 كيلو",
       "minAndroid": "أندرويد 5",
       "icon": "assets/icons/aswat-alhayawanat.png",
       "download": "download/aswat-alhayawanat-1.0.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.animalsounds",
+      "shots": []
     },
     {
       "id": "juz-amma",
@@ -76,12 +103,15 @@
       "platform": "أندرويد",
       "description": "تحفيظ جزء عمّ للأطفال آية آية، مع تكرار وسماع عشان الحفظ يثبت. مناسب للمراجعة مع الطفل في البيت.",
       "version": "1.0",
-      "updated": "2027-01-01",
+      "updated": "2026-12-31",
       "size": "41 كيلو",
       "minAndroid": "أندرويد 5",
       "icon": "assets/icons/hifz-juz-amma.png",
       "download": "download/hifz-juz-amma-1.1.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.quran",
+      "shots": []
     },
     {
       "id": "nidaa-al-falah",
@@ -97,7 +127,10 @@
       "icon": "assets/salat-icon.png",
       "download": "https://salat.weso.live/download/salat-prayer-times.apk",
       "site": "https://salat.weso.live",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.salat",
+      "shots": []
     },
     {
       "id": "weso-store",
@@ -111,9 +144,14 @@
       "size": "213 كيلو",
       "minAndroid": "أندرويد 6",
       "icon": "assets/icons/weso-store.png",
-      "shots": ["assets/shots/store-light.png", "assets/shots/store-dark.png"],
+      "shots": [
+        "assets/shots/store-light.png",
+        "assets/shots/store-dark.png"
+      ],
       "download": "download/weso-store-1.0.apk",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "com.weso.store"
     },
     {
       "id": "weso-deck",
@@ -129,7 +167,10 @@
       "icon": "assets/weso-mark.png",
       "download": "https://github.com/wesamtechno/wesamtechno.github.io/releases/download/deck-v0.9.0/WesoDeck-Setup.exe",
       "site": "https://weso.live/deck",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "WesoDeck (ويندوز)",
+      "shots": []
     },
     {
       "id": "weso-live-studio",
@@ -145,7 +186,10 @@
       "icon": "assets/weso-mark.png",
       "download": "",
       "site": "https://weso.live",
-      "available": true
+      "available": true,
+      "developer": "ويسو",
+      "package": "WesoLiveStudio (ويندوز)",
+      "shots": []
     },
     {
       "id": "fruit-crash",
@@ -156,7 +200,9 @@
       "description": "لعبة تجميع فواكه 3D: وصّل تلات فواكه من نفس النوع عشان تفرقعهم وتكسب نقط.",
       "version": "1.2",
       "updated": "2026-12-31",
-      "available": false
+      "available": false,
+      "developer": "ويسو",
+      "shots": []
     },
     {
       "id": "duck-invaders",
@@ -167,7 +213,9 @@
       "description": "شوتر على طريقة Chicken Invaders بس بالبط: 10 مراحل و4 أسلحة بتتطوّر.",
       "version": "1.2",
       "updated": "2026-12-31",
-      "available": false
+      "available": false,
+      "developer": "ويسو",
+      "shots": []
     },
     {
       "id": "my-english-letters",
@@ -178,7 +226,9 @@
       "description": "تعليم الحروف الإنجليزية للأطفال: شكل الحرف وصوته وكلمة تبدأ بيه.",
       "version": "1.1",
       "updated": "2026-12",
-      "available": false
+      "available": false,
+      "developer": "ويسو",
+      "shots": []
     },
     {
       "id": "home-expenses",
@@ -189,7 +239,9 @@
       "description": "تتبع مصاريف البيت بتصنيفات، وتشوف فلوسك راحت فين في الشهر.",
       "version": "1.0",
       "updated": "2026-12",
-      "available": false
+      "available": false,
+      "developer": "ويسو",
+      "shots": []
     }
   ]
 }
