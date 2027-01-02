@@ -20,50 +20,6 @@
   ],
   "items": [
     {
-      "id": "jigsaw",
-      "name": "تجميع صور",
-      "nameEn": "Weso Jigsaw",
-      "category": "games",
-      "platform": "أندرويد",
-      "description": "لعبة تجميع الصور: اختار صورة من صور اللعبة أو من معرض تليفونك، وحدّد الصعوبة ٣×٣ أو ٤×٤ أو ٥×٥، واسحب القطع لمكانها الصح. معاك مؤقت وعدّاد حركات و٣ تلميحات وخلط ومعاينة، والقطعة اللي في مكانها بتتنوّر.",
-      "version": "1.3",
-      "updated": "2027-01-02",
-      "size": "630 كيلو",
-      "minAndroid": "أندرويد 7",
-      "icon": "assets/icons/jigsaw.png",
-      "shots": [
-        "assets/shots/jigsaw-home.png",
-        "assets/shots/jigsaw-4x4.png",
-        "assets/shots/jigsaw-5x5.png",
-        "assets/shots/jigsaw-photo.png"
-      ],
-      "download": "download/weso-jigsaw-1.3.apk",
-      "available": true,
-      "developer": "ويسو",
-      "package": "com.weso.jigsaw"
-    },
-    {
-      "id": "arqam",
-      "name": "أرقام",
-      "nameEn": "Weso Arqam",
-      "category": "games",
-      "platform": "أندرويد",
-      "description": "لعبة أرقام: املأ الدواير الفاضية بأرقام تخلّي كل معادلة صح، أفقي ورأسي. تلات مستويات صعوبة، وعدد حياة محدود، وتلميح لما تقف، وزرار تحقق يوريك المعادلات الغلط ويعلّمها بالأحمر.",
-      "version": "1.1",
-      "updated": "2027-01-02",
-      "size": "241 كيلو",
-      "minAndroid": "أندرويد 7",
-      "icon": "assets/icons/arqam.png",
-      "shots": [
-        "assets/shots/arqam-1.png",
-        "assets/shots/arqam-2.png"
-      ],
-      "download": "download/arqam-1.1.apk",
-      "available": true,
-      "developer": "ويسو",
-      "package": "live.weso.arqam"
-    },
-    {
       "id": "arrows",
       "name": "أسهم",
       "nameEn": "Arrows",
